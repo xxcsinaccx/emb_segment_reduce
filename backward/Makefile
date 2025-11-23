@@ -4,7 +4,7 @@
 HIPCC = hipcc
 
 # Source and target
-SRC = emb_segment_reduce_bwd.hip
+SRC = origin.hip
 TARGET = applications_emb_segment_reduce_bwd
 
 # Compiler flags
